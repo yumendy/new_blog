@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="BranchesTreeState">
     <expand>
       <path>
@@ -17,6 +20,58 @@
   <component name="ChangeListManager">
     <list default="true" id="53afb18d-7cc9-498d-8ab8-85ea4ae2d6ee" name="Default Changelist" comment="update book list">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_config.next.yml" beforeDir="false" afterPath="$PROJECT_DIR$/_config.next.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/One more time, one more chance.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/One more time, one more chance.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/Python Challenge攻略-00.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/Python Challenge攻略-00.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/Python Challenge攻略-01.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/Python Challenge攻略-01.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/The Secret.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/The Secret.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/Ubuntu更新时提示-boot空间不足解决方案.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/Ubuntu更新时提示-boot空间不足解决方案.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/无题.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/无题.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/随感（一）.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/随感（一）.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2014/随感（二）.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2014/随感（二）.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/OpenWrt ipv6 NAT配置.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/OpenWrt ipv6 NAT配置.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-02.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-02.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-03.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-03.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-04.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-04.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-05.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-05.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-06.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-06.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-07.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-07.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-08.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-08.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-09.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-09.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-10.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-10.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-11.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-11.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-12.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-12.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-13.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-13.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-14.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-14.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-15.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-15.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-16.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-16.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-17.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-17.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-18.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-18.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-19.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python Challenge攻略-19.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/Python中两种文件写入方式比较.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/Python中两种文件写入方式比较.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/将Python脚本打包为exe文件.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/将Python脚本打包为exe文件.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/段喵教你用20行代码搞定计算方法实验1.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/段喵教你用20行代码搞定计算方法实验1.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2015/闲的蛋疼系列之那个裙子到底什么颜色.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2015/闲的蛋疼系列之那个裙子到底什么颜色.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2016/Linux下Git Server搭建.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2016/Linux下Git Server搭建.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2016/Python多进程编程中进程池锁共享问题.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2016/Python多进程编程中进程池锁共享问题.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2016/京东评论爬虫一则.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2016/京东评论爬虫一则.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2016/使用nginx-uwsgi部署django应用.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2016/使用nginx-uwsgi部署django应用.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2016/朋友圈里的九图脚本.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2016/朋友圈里的九图脚本.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2016/部落格记.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2016/部落格记.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2017/逃课日记.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2017/逃课日记.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2019/又一个博客.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2019/又一个博客.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2020/好好生活.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2020/好好生活.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2020/湘江边的随感.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2020/湘江边的随感.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2020/聊一聊信息流和读书.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2020/聊一聊信息流和读书.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2021/2020年终随感.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2021/2020年终随感.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2021/ES字段类型简介.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2021/ES字段类型简介.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2021/python3-共享内存模块简介.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2021/python3-共享内存模块简介.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2021/命令行时钟流工具.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2021/命令行时钟流工具.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2021/致站台.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2021/致站台.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/_posts/2021/香辣鱿鱼虾干锅.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/_posts/2021/香辣鱿鱼虾干锅.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/book-list/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/source/book-list/index.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/next" beforeDir="false" afterPath="$PROJECT_DIR$/themes/next" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,35 +104,35 @@
       <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
     </file-type-list>
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="1iV0Uc4vqbtS9Xag43TfqxzKlLP" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+  <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
-    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="javascript.karma.karma_node_package_dir" value="" />
-    <property name="js.buildTools.grunt.grunt-cli.package" value="" />
-    <property name="js.buildTools.gulp.gulp_package_dir" value="" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="node.js.detected.package.eslint" value="true" />
-    <property name="node.js.detected.package.tslint" value="true" />
-    <property name="node.js.path.for.package.eslint" value="project" />
-    <property name="node.js.path.for.package.tslint" value="project" />
-    <property name="node.js.selected.package.eslint" value="(autodetect)" />
-    <property name="node.js.selected.package.tslint" value="(autodetect)" />
-    <property name="nodejs.jest.jest_package" value="" />
-    <property name="nodejs.mocha.mocha_node_package_dir" value="" />
-    <property name="nodejs.protractor.protractor_package" value="" />
-    <property name="nodejs_package_manager_path" value="npm" />
-    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
-    <property name="vue.rearranger.settings.migration" value="true" />
-  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/Users/duanyi/Documents/Code/new_blog",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.server -p 4000.executor": "Run",
+    "npm.server.executor": "Run",
+    "settings.editor.selected.configurable": "com.tencent.code.intel.settings.ApplicationConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\hexo\new_blog\source\_posts\2021" />
@@ -87,7 +142,7 @@
       <recent name="D:\hexo\new_blog\source\_posts\2020" />
     </key>
   </component>
-  <component name="RunManager" selected="npm.server">
+  <component name="RunManager" selected="npm.server -p 4000">
     <configuration default="true" type="js.build_tools.grunt">
       <node-interpreter value="project" />
       <envs />
@@ -112,20 +167,28 @@
       <envs />
       <method v="2" />
     </configuration>
-    <configuration name="server" type="js.build_tools.npm" nameIsGenerated="true">
+    <configuration name="server -p 4000" type="js.build_tools.npm" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
       <command value="run" />
       <scripts>
         <script value="server" />
       </scripts>
-      <node-interpreter value="project" />
+      <arguments value="-p 4000" />
+      <node-interpreter value="$USER_HOME$/.nvm/versions/node/v27.0.0-alpha.0.2.0/bin/node" />
       <envs />
       <method v="2" />
     </configuration>
     <list>
       <item itemvalue="npm.build" />
-      <item itemvalue="npm.server" />
+      <item itemvalue="npm.server -p 4000" />
     </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -168,6 +231,10 @@
       <workItem from="1620610097677" duration="114000" />
       <workItem from="1620610277198" duration="658000" />
       <workItem from="1622379628155" duration="18000" />
+      <workItem from="1743045551703" duration="4257000" />
+      <workItem from="1743122912223" duration="771000" />
+      <workItem from="1796349227105" duration="66000" />
+      <workItem from="1796349299864" duration="11501000" />
     </task>
     <task id="LOCAL-00001" summary="2020-10-6">
       <created>1601983050826</created>
@@ -384,7 +451,6 @@
         <entry key="MAIN">
           <value>
             <State>
-              <option name="SHOW_ROOT_NAMES" value="true" />
               <option name="FILTERS">
                 <map>
                   <entry key="branch">
@@ -396,12 +462,12 @@
                   </entry>
                 </map>
               </option>
+              <option name="SHOW_ROOT_NAMES" value="true" />
             </State>
           </value>
         </entry>
       </map>
     </option>
-    <option name="oldMeFiltersMigrated" value="true" />
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
